@@ -9,13 +9,13 @@ last_name: Murray
 contact_note: >
   See my contact image for the best ways to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Staff scientist at Sandia National Laboratories. Randomized numerical linear algebra,
+  Senior Member of Technical Staff at Sandia National Laboratories. Randomized numerical linear algebra,
   mathematical optimization, and quantum characterization, verification, and validation.
 footer_text: >
   Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and the
   <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme,
   hosted on <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Riley Murray, randomized numerical linear algebra, mathematical optimization, quantum computing, CVXPY, RandBLAS, sageopt, Sandia
+keywords: Riley Murray, randomized numerical linear algebra, mathematical optimization, quantum computing, CVXPY, RandBLAS, RandLAPACK, pyGSTi, sageopt, Sandia
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 📐 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -190,6 +190,7 @@ kramdown:
 # Includes & excludes
 include: ["_pages", "_scripts"]
 exclude:
+  - cv-main-reference.tex
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
