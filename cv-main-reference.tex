@@ -1,0 +1,629 @@
+\documentclass{article}
+\usepackage{scimisc-cv}
+\usepackage{changepage}
+\usepackage{enumitem}
+
+\title{Riley Murray's CV, November 22, 2026}
+\author{Riley Murray}
+\date{November 2026}
+
+%% These are custom commands defined in scimisc-cv.sty
+\cvname{Riley J. Murray}
+\cvpersonalinfo{
+rjmurray@berkeley.edu \cvinfosep
+\href{https://github.com/rileyjmurray}{github.com/rileyjmurray} \cvinfosep
+\href{https://rileymurray.ai/}{rileymurray.ai} \cvinfosep
+916-276-2033
+}
+
+\begin{document}
+
+% \maketitle %% This is LaTeX's default title constructed from \title,\author,\date
+
+\makecvtitle %% This is a custom command constructing the CV title from \cvname, \cvpersonalinfo
+
+
+\section{Affiliations and Training}
+
+\vspace{0.125cm}
+
+% \begin{itemize}[label={},itemsep={0.75em}]
+% \item
+Staff positions
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+\vspace{-1ex}
+    \item Senior Member of Technical Staff, \href{https://qpl.sandia.gov/}{Quantum Performance Lab}, Sandia National Laboratories. \hfill 2023 -- present
+\end{itemize}
+% \item 
+Postdoctoral positions
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+\vspace{-1ex}
+    \item  % \textcolor{black}{................}
+    \href{https://vis.lbl.gov/}{Machine Learning and Analytics Group}, Lawrence Berkeley National Lab.  \hfill 2022 -- 2023
+    \item %\textcolor{black}{..}
+    \href{https://icsi.berkeley.edu/research-groups/ai-and-big-data-group/}{Big Data Group}, International Computer Science Institute. \hfill 2021 -- 2023
+    \item \href{https://bebop.cs.berkeley.edu/}{BeBOP Group}, UC Berkeley, Department of EECS.
+    %\textcolor{black}{..............}
+    \hfill 2021 -- 2022
+\end{itemize}
+% \item
+Education 
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \vspace{-1ex}
+    \item Ph.D., Computing and Mathematical Sciences, Caltech. \hfill 2016 -- 2021
+    % \begin{itemize}
+    %     \item Thesis: \textit{Applications of convex analysis to signomial and polynomial nonnegativity problems}.
+    %     \item Advised by Venkat Chandrasekaran and Adam Wierman.
+    % \end{itemize}
+    \item B.S., Industrial Engineering and Operations Research, UC Berkeley. \hfill 2012 -- 2016
+\end{itemize}
+% \end{itemize}
+
+
+\iffalse
+Senior Member of Technical Staff, Sandia National Laboratories \hfill 2023 -- present \\[1ex]
+Postdoctoral studies \hfill 2021 -- 2023
+\\[0.5ex] 
+\textcolor{white}{------} International Computer Science Institute. \\[1ex]
+Ph.D., Computing and Mathematical Sciences, Caltech. \hfill 2016 -- 2021 \\[0.5ex] 
+\textcolor{white}{------}Thesis: \textit{Applications of convex analysis to signomial and polynomial nonnegativity problems}.
+\\[0.5ex]
+\textcolor{white}{------}Advised by Venkat Chandrasekaran and Adam Wierman.\\[1ex]
+B.S., Industrial Engineering and Operations Research, UC Berkeley. \hfill 2012 -- 2016 \\[0.5ex]
+
+
+\section{Postgraduate Affiliations}
+
+\vspace{0.125cm}
+
+\begin{itemize}[label={},itemsep={0.75em}]
+\item Sandia National Laboratories \hfill Livermore, California
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item Senior Member of Technical Staff (100\% FTE): August 2023 -- present.
+\end{itemize}
+\item International Computer Science Institute \hfill Berkeley, California
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item Postdoctoral Researcher (50\% FTE): July 2021 -- January 2023.
+    \item Research Scientist (25\% FTE): January 2023 -- August 2023.
+\end{itemize}
+\item Lawrence Berkeley National Laboratory \hfill Berkeley, California
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item Lab Affiliate (0\% FTE): October 2022 -- January 2023.
+    \item Project Scientist (75\% FTE): January 2023 -- August 2023.
+\end{itemize}
+\item UC Berkeley, Department of EECS \hfill Berkeley, California
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item Postdoctoral Researcher (50\% FTE): July 2021 -- January 2023.
+\end{itemize}
+\end{itemize}
+
+
+\vspace{0.25cm}
+
+\section{Education}
+
+\vspace{0.125cm}
+
+Ph.D., Computing and Mathematical Sciences, Caltech. Defended May 13, 2021.\\[0.5ex] 
+\textcolor{white}{------}Thesis: \textit{Applications of convex analysis to signomial and polynomial nonnegativity problems}.
+\\[0.5ex]
+%\textcolor{white}{----------------}2022 Amori Doctoral Prize.\\[0.5ex]
+\textcolor{white}{------}Advised by Venkat Chandrasekaran and Adam Wierman.\\[1ex]
+B.S., Industrial Engineering and Operations Research (minor Electrical Engineering), UC Berkeley, 2016.
+
+\fi
+
+\vspace{0.25cm}
+
+\section{Open-Source Software Development}
+
+\vspace{0.25cm}
+
+\begin{itemize}[label={},itemsep={0.75em}]
+\item Lead developer of \textit{\href{https://randblas.readthedocs.io/en/stable/}{RandBLAS | C++ kernels for modern randomized numerical linear algebra algorithms }} \hfill 2021 -- present
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item Sparse kernels (SPMM and TRSM) support all combinations of CSC/CSR and row-major or column-major dense matrix layout.
+    \item Thread-invariant parallelism for random number generation.
+    \item Extensive tests (including novel statistical tests) and web documentation.
+\end{itemize}
+\item Co-lead developer of \textit{\href{https://github.com/BallisticLA/RandLAPACK/}{RandLAPACK | high-performance randomized numerical linear algebra algorithms}} \hfill 2021 -- present
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item Truncated SVD methods (subspace iteration and Krylov subspace) for linear operators.
+    \item Full QR decomposition (with and without pivoting) of dense matrices.
+    \item Randomized preconditioners for dense and sparse matrices; block Krylov linear solvers.
+    \item Support for kernel matrices and abstract linear operators.
+\end{itemize}
+\item Maintainer of \textit{\href{https://github.com/sandialabs/pyGSTi}{pyGSTi | a python package for characterizing quantum information processors}} \hfill 2023 -- present
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item Handles experiment design, model fitting, model analysis, and report generation.
+    \item Under development for 10 years, with over 100,000 lines of Python code across 400 files.
+    \item I've \href{https://github.com/sandialabs/pyGSTi/pulls?q=is:pr+state:merged+author:rileyjmurray}{merged 100 PRs} since joining the project, and have been the most active contributor since 2024.
+\end{itemize}
+\item Maintainer of \textit{\href{https://github.com/cvxpy/cvxpy}{CVXPY | convex optimization in python}} \hfill  2018 -- present
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item CVXPY is in the top 1\% of Python packages by PyPI downloads; formally designated as ``critical''  for the Python ecosystem.
+    \item 2023: I led extension of quantum information functionality and incorporated sparse Cholesky submodule.
+    \item 2022: I served as a mentor for CVXPY's first-ever participation in Google Summer of Code.
+    \item 2022: I led our adoption of semantic versioning, starting with CVXPY 1.2.0.
+    \item 2019: I became CVXPY's third \textbf{core developer}; I am the only core developer who has never held a Stanford affiliation.
+\end{itemize}
+\end{itemize}
+
+
+\vspace{0.25cm}
+
+\section{Research}
+
+\vspace{0.125cm}
+
+I've divided my research into categories. Years at right indicate when a project was completed, not necessarily published.
+
+\vspace{0.125cm}
+
+\subsection{Numerical linear algebra (2021 -- present)}
+
+I focus on algorithms that use randomness to achieve improved efficiency without loss of accuracy.
+% This is similar in spirit to how the QuickSort algorithm uses randomness, but always returns a sorted list.
+
+\begin{itemize}[label={},itemsep={0.75em}]
+\item \textit{Randomized numerical linear algebra: a perspective on the field with an eye to software}  \hfill ongoing 
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Michael Mahoney, James Demmel, Jack Dongarra \textit{et al.}
+    \item Available at \href{https://arxiv.org/abs/2302.11474}{\textbf{arXiv}:2302.11474}. In revisions, awarded a contract by \textbf{SIAM Books}.
+    % \item A 202-page bridge between the theoretical computer science and numerical analysis communities.
+\end{itemize}
+\item \textit{Trustworthy numerical software in the age of AI: what would Turing do?} \hfill 2026
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Kimon Fountoulakis, Maksim Melnichenko, Michael Mahoney \textit{et al.}
+    \item Available at \href{https://arxiv.org/abs/2611.21570}{\textbf{arXiv}:2611.21570}.
+\end{itemize}
+\item \textit{Anatomy of high-performance column-pivoted QR decomposition} \hfill 2025
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Maksim Melnichenko, Piotr Luszczek, Mark Gates \textit{et al.}
+    \item Available at \href{https://arxiv.org/abs/2507.00976}{\textbf{arXiv}:2507.00976}.
+\end{itemize}
+\item  \textit{CholeskyQR with Randomization and Pivoting for Tall Matrices (CQRRPT)}  \hfill 2024
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Maksim Melnichenko, Oleg Balabanov, James Demmel \textit{et al.}
+    \item Published in \textbf{SIAM Journal on Matrix Analysis and Applications}, 2025.
+    % \item A numerically stable algorithm for QR with column pivoting and its high-performance implementation.
+\end{itemize}
+\item \textit{Interface for sparse linear algebra operations}  \hfill 2024
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Anzt, Armstrong, Brock, Buluç, Davis, Demmel, Gates, Li \textit{et al.}
+    \item Available at \href{https://arxiv.org/abs/2411.13259}{\textbf{arXiv}:2411.13259}.
+\end{itemize}
+\item \textit{Surrogate-based autotuning for randomized sketching algorithms in regression problems} \hfill 2023
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Younghyun Cho, James Demmel, Michał Dereziński \textit{et al.} 
+    \item Published in \textbf{SIAM Journal on Matrix Analysis and Applications}, 2025.
+\end{itemize}
+\item \textit{Fast multiplication of random dense matrices with sparse matrices}  \hfill 2023
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Tianyu Liang, Aydın Buluç, and James Demmel.
+    \item Published in \textbf{IPDPS Proceedings}, 2024.
+\end{itemize}
+\item \textit{Fast Exact Leverage Score Sampling from Khatri--Rao Products with Applications to Tensor Decomposition} \hfill 2023
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Vivek Bharadwaj, Osman Malik, Laura Grigori \textit{et al.}
+    \item Published in \textbf{NeurIPS Proceedings}, 2023.
+    % \item Efficient and statistically-optimal row sampling of matrices in structured least squares problems.
+\end{itemize}
+\item \textit{Distributed-Memory Randomized Algorithms for Sparse Tensor CP Decomposition} \hfill 2022
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Vivek Bharadwaj, Osman Malik, Aydın Buluç \textit{et al.}
+    \item Published in \textbf{SPAA Proceedings}, 2024.
+    % \item Combined randomization with novel data-movement strategy to decompose tensors with billions of nonzeros.
+\end{itemize}
+% \item \textit{Sampling-Based Decomposition Algorithms for Arbitrary Tensor Networks} \hfill 2022
+% \begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+%     \item With Osman Malik and Vivek Bharadwaj.
+%     \item Available at \href{https://arxiv.org/abs/2210.03828}{\textbf{arXiv}:2210.03828}.
+%     % \item Statistically optimal sampling methods for alternating least squares approaches to tensor decomposition.
+% \end{itemize}
+\end{itemize}
+
+\vspace{0.25cm}
+
+\subsection{Quantum computing (2023 -- present)}
+
+I develop methods for characterizing and benchmarking quantum computers.
+
+\begin{itemize}[label={},itemsep={0.75em}]
+\item \textit{Detailed, interpretable characterization of mid-circuit measurement on a transmon qubit} \hfill 2026
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Piper Wysocki, Luke Burkhart, Robin Blume-Kohout, Kenneth Rudinger \textit{et al.}
+    \item Available at \href{https://arxiv.org/abs/2602.03938}{\textbf{arXiv}:2602.03938}.
+\end{itemize}
+\item \textit{Certifying the quantumness of a nuclear spin qudit through its uniform precession}  \hfill 2024
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Arjen Vaartjes, Martin Nurizzo, Robin Blume-Kohout, Andrea Morello \textit{et al.}
+    \item Published in \textbf{Newton}, 2025.
+\end{itemize}
+\item \textit{Schr\"{o}dinger cat states of a nuclear spin qudit in silicon} \hfill 2024
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Xi Yu, Benjamin Wilhelm, Robin Blume-Kohout, Andrea Morello \textit{et al.}
+    \item Published in \textbf{Nature Physics}, 2025.
+\end{itemize}
+\item \textit{Randomized benchmarking with synthetic quantum circuits} \hfill 2024
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Yale Fan, Thaddeus Ladd, Kevin Young, and Robin Blume-Kohout.
+    \item Published in \textbf{Quantum Science and Technology}, 2026.
+\end{itemize}
+\end{itemize}
+
+\vspace{0.125cm}
+
+ 
+\subsection{Mathematical optimization and operations research (2015 -- present)}
+
+% Signomials are a generalization of polynomials, where exponents can be any real number.
+%I have developed new convex relaxation methods for nonconvex signomial and polynomial optimization.
+%The methods exploit sparsity in the monomial basis.
+%The complexity of these methods scales independently of a polynomial's degree.
+
+I've worked extensively in mathematical optimization.
+Here are my works on that topic that don't relate to quantum computing.
+My Ph.D.~thesis work concerned convex relaxations for nonconvex signomial optimization problems.
+% Signomials generalize polynomials by allowing exponents of any real number.
+
+\begin{itemize}[label={},itemsep={0.75em}]
+\item \textit{CVXPY 1.9: Recent Advances in Optimization Modeling Software} \hfill 2026
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With William Zhang, Parth Nobel, Aryaman Jeendgar, Philipp Schiele, and Steven Diamond.
+    \item Available at \href{https://arxiv.org/abs/2606.14891}{\textbf{arXiv}:2606.14891}.
+\end{itemize}
+\item \textit{Algebraic perspectives on signomial optimization} \hfill 2021
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Mareike Dressler.
+    \item Published in \textbf{SIAM Journal on Applied Algebra and Geometry}, 2022.
+    % \item Developed novel convex relaxation hierarchies that provably converge to solve nonconvex optimization problems.
+\end{itemize}
+\item \textit{Sublinear circuits and the constrained signomial nonnegativity problem} \hfill 2020
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Helen Naumann and Thorsten Theobald.
+    \item Published in \textbf{Mathematical Programming}, 2022.
+    % \item Convex-combinatorial analysis of the method introduced in my ``partial dualization'' paper.
+\end{itemize}
+\item \textit{Robust market equilibria with uncertain preferences} \hfill 2019
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Christian Kroer, Alexander Peysakhovich, and Parikshit Shah.
+    \item Published in \textbf{AAAI Proceedings}, 2020.
+    % \item Combine robust optimization and matrix completion for practical and theoretically sound equilibrium concept.
+\end{itemize}
+\item \textit{Signomial and polynomial optimization via relative entropy and partial dualization} \hfill 2019
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Venkat Chandrasekaran and Adam Wierman.
+    \item Published in \textbf{Mathematical Programming Computation}, 2021 (online 2020).
+    % \item Novel methods for constrained optimization and solution recovery. Extensive benchmarks.
+\end{itemize}
+\item \textit{Newton polytopes and relative entropy optimization} \hfill 2018
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Venkat Chandrasekaran and Adam Wierman.
+    \item Published in \textbf{Foundations of Computational Mathematics}, 2021.
+    % \item Sparsity preserving positivity certificates, exactness of convex relaxations, efficient methods for polynomials.
+\end{itemize}
+\item \textit{Structured feedback optimization for Metzler dynamics} \hfill 2018
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With James Anderson.
+    \item Published in \textbf{IEEE CDC Proceedings}, 2018.
+    % \item Use mixed-integer convex programming to minimize cost function subject to closed-loop stability constraint.
+\end{itemize}
+\item \textit{Scheduling Ambulance Fleets | The San Francisco Fire Department } \hfill 2016
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Jesus Mora and Philip Kaminsky. \textbf{Technical report} (available upon request).
+    \item Forecast with queuing theory and Fourier series. Schedule using mixed-integer linear programming and graph coloring.
+    \item \textbf{Deployed in 2017}. Reduced 90th-percentile response times by approximately 1 minute.
+\end{itemize}
+\item \textit{Scheduling distributed clusters of parallel machines: primal-dual and LP-based approximation algorithms} \hfill 2015
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Samir Khuller and Megan Chao.
+    \item Short version published in \textbf{ESA Proceedings}, 2016. Full version published in \textbf{Algorithmica}, 2018 (online 2017).
+    % \item Developed constant-factor approximation algorithms for a new grid computing model.
+\end{itemize}
+\end{itemize}
+
+\vspace{0.25cm}
+
+ 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%   BEGIN IF FALSE
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\iffalse
+\vspace{0.25cm}
+\vspace{0.25cm}
+
+\subsection{End-to-end applied data science}
+
+\begin{itemize}[label={},itemsep={0.75em}]
+\item \textit{Market Equilibrium as a Ranking Tool | Facebook Core Data Science} \hfill 2019
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Monica Bhole and Parikshit Shah. \textbf{Technical report} (approved for the public; available upon request).
+    \item Model prospective employers as buyers in a labor market, comprised of users of Facebook Jobs platform.
+\end{itemize}
+\item \textit{Scheduling Ambulance Fleets | The San Francisco Fire Department } \hfill 2016
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With Jesus Mora and Philip Kaminsky. \textbf{Technical report}, available upon request.
+    \item Forecast with queuing theory and Fourier series. Schedule using mixed-integer LP and graph coloring.
+    \item \textbf{Deployed in 2017}. Reduced 90th-percentile response times by approximately 1 minute.
+\end{itemize}
+\end{itemize}
+\fi
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%   END IF FALSE
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%   BEGIN IF FALSE
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\iffalse
+\vspace{0.25cm}
+
+\subsection{Additional research}
+\begin{itemize}[label={},itemsep={0.75em}]
+\item \textit{Robust market equilibria with uncertain preferences} \hfill 2019
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With C. Kroer, A. Peysakhovich, and P. Shah.
+    \item Published in \textbf{Proceedings of AAAI 2020}.
+    \item Combine robust optimization and matrix completion for practical and theoretically sound equilibrium concept.
+\end{itemize}
+\item \textit{Structured feedback optimization for Metzler dynamics} \hfill 2018
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With J. Anderson. Published in \textbf{Proceedings of IEEE CDC 2018}.
+    \item Use mixed-integer convex programming to minimize cost function subject to closed-loop stability constraint.
+\end{itemize}
+\item \textit{Scheduling distributed clusters of parallel machines: primal-dual and LP-based approximation algorithms} \hfill 2016
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item With S. Khuller and M. Chao. \textbf{ESA 2016 Proceedings}, full version in \textbf{Algorithmica} 2017.
+    \item Developed constant-factor approximation algorithms for a new grid computing model.
+\end{itemize}
+\end{itemize}
+\fi
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%   END IF FALSE
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\vspace{0.25cm}
+
+\section{Grants and Fellowships}
+
+\vspace{0.125cm}
+
+\begin{itemize}[itemsep={0.125em}]
+    \item 2024 Sandia National Laboratories LDRD, \$250,000, sole PI.
+    \item 2023 SIAM Early Career Travel Award for ICIAM, \$2,000.
+    \item 2022 NumFOCUS Small Development Grant, \textit{Revamping CVXPY's Web Documentation}, \$4,000.
+    \item 2019 Max Planck Institute for Mathematics in the Sciences, Visiting Researcher Grant, \$5,000.
+    \item 2018 NSF Graduate Research Fellowship, \$150,000.
+    \item 2016 Caltech Division of Engineering and Applied Science Fellowship, \$50,000.
+\end{itemize}
+
+\vspace{0.25cm}
+
+\section{Awards and Honors}
+
+\vspace{0.125cm}
+
+\begin{itemize}[itemsep={0.125em}]
+    \item 2021 Caltech Department of Computing and Mathematical Sciences Amori Doctoral Prize (PhD thesis award).
+    \item 2019 Caltech Department of Computing and Mathematical Sciences Graduate Teaching Award.
+    \item 2016 UC Berkeley Department of IEOR Faculty Award.
+    \item 2015 joined Tau Beta Pi.
+    % \item 2014 joined Alpha Pi Mu, industrial engineering honor society.
+\end{itemize}
+
+\vspace{0.25cm}
+
+\section{Presentations}
+
+\vspace{0.125cm}
+
+\subsection{Invited talks}
+
+\begin{itemize}[itemsep={0.125em}]
+    \item 2025/06: Los Alamos National Lab. \textit{Randomized numerical linear algebra: why you should care and how you can use it.}
+    \item 2024/09: Rice University. \textit{The frontier of randomization for scalable data analysis and matrix computations.}
+    \item 2022/11: Sandia National Labs. \textit{Randomized numerical linear algebra.}
+    \item 2022/05: Stanford University. \textit{Randomized linear algebra: standard libraries and applications to kernel ridge regression}.
+    \item 2021/11: Apple, Inc. \textit{Bringing randomized algorithms to LAPACK.}
+    \item 2021/10: The MathWorks, Inc. \textit{Bringing randomized algorithms to LAPACK.}
+    \item 2020/12: Sandia National Labs. \textit{Convex relaxations and computational optimization.}
+    \item 2020/11: UC Berkeley. \textit{Convex relaxations and computational optimization.}
+    \item 2020/08: UC Davis. \textit{Understanding X-nonnegative signomials, by way of X-circuits.}
+    \item 2020/04: MIT. \textit{Conditional moment relaxations and sums of am/gm-exponentials.}
+    \item 2019/10: TU Braunschweig. \textit{Relative entropy and partial dualization.}
+    \item 2019/10: Goethe University Frankfurt. \textit{Relative entropy and partial dualization.}
+    \item 2019/10: Max Planck Institute for Mathematics in the Sciences. \textit{Relative entropy and partial dualization.}
+    \item 2019/07: Facebook, Inc. \textit{Sparsity exploiting methods in signomial programming.}
+    \item 2019/05: Banff International Research Station. \textit{SAGE certificates for signomial and polynomial nonnegativity.}
+\end{itemize}
+
+
+\subsection{Contributed talks}
+
+\begin{itemize}[itemsep={0.125em}]
+    \item 2025/11: What's the deal with RandBLAS and RandLAPACK? Saint Louis (IEEE/ACM SC).
+    \item 2024/05: Fast Low-Rank QRCP of Sparse Matrices -- with RandBLAS! Paris (SIAM LA).
+    \item 2023/11: The Roles of Sparse Matrices in Emerging Standards for Randomized Dimension Reduction. UT Knoxville.
+    \item 2023/08: RandBLAS -- an aspiring standard library, and why it matters. Tokyo (ICIAM).
+    \item 2023/03: RandBLAS and RandLAPACK -- Standard Libraries for RandNLA. Amsterdam (SIAM CSE).
+    \item 2022/07: Convex Optimization with CVXPY. Four hour tutorial at SciPy Conference 2022.
+    \item 2019/08: Solving signomial programs with SAGE certificates and partial dualization. TU Berlin (ICCOPT).
+    \item 2019/07: A generalization of SAGE certificates for constrained optimization. University of Bern (SIAM AG).
+    \item 2018/07: Newton polytopes and relative entropy optimization. University of Bordeaux (ISMP).
+    \item 2016/08: Concurrent cluster scheduling. University of Aarhus (ESA).
+\end{itemize}
+
+%\subsection{Poster sessions}
+%
+%\begin{adjustwidth}{0.5cm}{}
+%\begin{itemize}
+%    \item 2019/05: Relative entropy and partial dualization. Caltech, Dept. of CMS (Meeting of the Minds).
+%    \item 2019/04: Relative entropy and partial dualization. Caltech, Southern California Applied Mathematics Symposium.
+%    \item 2018/10: Newton polytopes and relative entropy optimization. ICERM, Brown University.
+%    \item 2018/05: Optimizing over the set of stable linear systems. Caltech, Dept. of CMS (Meeting of the Minds).
+%\end{itemize}
+%\end{adjustwidth}
+
+\vspace{0.25cm}
+
+\section{Conference Organization}
+
+\vspace{0.125cm}
+
+\begin{itemize}[label={},itemsep={0.75em}]
+\item Supercomputing 2026. Birds of a Feather session co-organized with Maksim Melnichenko.
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item \textit{\href{https://sc26.conference-program.com/presentation/?id=bof235\&sess=sess413}{Numerical linear algebra in the age of coding agents}}.
+\end{itemize}
+\item Supercomputing 2025. Birds of a Feather session co-organized with Maksim Melnichenko.
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item \textit{Randomized numerical linear algebra in HPC: towards a sustainable, scalable software ecosystem}. Presentations by Maksim Melnichenko, Sherry Li, Weslley Pereira, Vivak Patel, Vasileios Georgiou, and myself.
+    % Presentations by Maksim Melnichenko (UT Knoxville), Sherry Li (LBNL), Weslley Pereira (NREL), Vivak Patel (UW Madison), Vasileios Georgiou (Purdue), and myself.
+\end{itemize}
+\item SIAM Conference on Optimization 2021. Minisymposium.
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item \textit{Polynomial optimization on the positive orthant}. Presentations by Lukas Wachter, Alan Wang, Mareike Dressler, and myself.
+    % Presentations by Lukas Wachter (ABB), Alan Wang (Vector Institute), Mareike Dressler (UCSD), and myself.
+\end{itemize}
+\item ICCOPT 2019. Co-organized two minisymposia with Venkat Chandrasekaran.
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item \textit{Sparse polynomial optimization}. Presentations by Jie Wang, Venkat Chandrasekaran, and Henning Seidler.
+    % Presentations by Jie Wang (LAAS-CNRS), Venkat Chandrasekaran (Caltech), and Henning Seidler (TU Berlin).
+    \item \textit{Signomial optimization and log-log convexity}. Presentations by Akshay Agrawal, Berk Ozturk, and myself.
+    % Presentations by Akshay Agrawal (Stanford), Berk Ozturk (MIT), and myself.
+\end{itemize}
+\end{itemize}
+
+\vspace{0.25cm}
+
+\section{Journal Refereeing}
+
+\vspace{0.125cm}
+
+%% Journal names in this section are abbreviated ("Journal" -> "J.") so the
+%% three columns fit at body font size with legible gutters between them.
+\begin{minipage}[t]{.22\textwidth}
+\subsection{Quantum computing}
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item Physical Review X
+    \item Physical Review Research
+    \item Nature Communications
+\end{itemize}
+\end{minipage}\hfill% This must go next to `\end{minipage}`
+\begin{minipage}[t]{.33\textwidth}
+\subsection{Mathematical optimization}
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item Mathematical Programming Series A
+    \item European J.~of Operational Research
+    \item SIAM J.~on Optimization
+    \item SIAM J.~on Applied Dynamical Systems
+\end{itemize}
+\end{minipage}\hfill% This must go next to `\end{minipage}`
+\begin{minipage}[t]{.37\textwidth}
+\subsection{Numerical linear algebra}
+\begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+    \item BIT Numerical Mathematics
+    \item J.~of Scientific Computing
+    \item Linear Algebra and its Applications
+    \item SIAM J.~on Mathematics of Data Science
+    \item SIAM J.~on Matrix Analysis and Applications
+\end{itemize}
+\end{minipage}%
+
+% \begin{itemize}[label={},itemsep={0.75em}]
+% \item Quantum computing
+% \begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+%     \item Physical Review X.
+%     \item Physical Review Research.
+%     \item Nature Communications.
+% \end{itemize}
+% \item Linear algebra
+% \begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+%     \item BIT Numerical Mathematics
+%     \item SIAM Journal on Scientific Computing.
+%     \item SIAM Journal on Mathematics of Data Science.
+%     \item SIAM Journal on Matrix Analysis and Applications.
+%     \item Journal of Scientific Computing.
+% \end{itemize}
+% \item Mathematical optimization
+% \begin{itemize}[label={•},topsep={0.2em},leftmargin={1em}]
+%     \item Mathematical Programming Series A.
+%     \item SIAM Journal on Optimization.
+%     \item SIAM Journal on Applied Dynamical Systems.
+%     \item European Journal of Operational Research.
+% \end{itemize}
+% \end{itemize}
+
+
+\iffalse
+% \vspace{0.25cm}
+% \section{Selected Mentoring Experience}
+% \vspace{0.125cm}
+%
+% \begin{itemize}
+%     \item Berkeley, MS thesis of Rahul Shah.
+%     \item BITS Pilani, MS thesis of Aryaman Jeendgar. Now PhD at TUM.
+%     \item Caltech, SURF for Anish Senapati. Now PhD at Stanford.
+%     \item TinyML M.Eng. group.
+%     \item IPAM workshop.
+% \end{itemize}
+% CMS Department Prelim Prep Program (co-founder) \hfill Caltech, AY 2017-2018.
+% \begin{itemize}
+%     \item Wrote exam questions in optimization, linear analysis, probability, algorithms, and control theory.
+%     \item Recruited senior PhD students to help conduct mock prelims: 90 minutes written, 30 minutes oral.
+%     \item Program continues today in expanded scope; second year students serve as leadership.
+% \end{itemize}
+\fi
+
+\iffalse
+% \section{Teaching Experience}
+% Mathematical optimization (teaching assistant) \hfill Caltech, Fall 2018, 2019.
+% \begin{itemize}
+%     \item Hold office hours, grade problem sets and exams, manage Piazza.
+%     \item Design homework problems on implementing optimization algorithms (continuous and discrete).
+% \end{itemize}
+% Probability and risk analysis for engineers (support staff) \hfill UC Berkeley, Fall 2015.
+% \begin{itemize}
+%     \item Held four hours of office hours per week (typical weekly attendance of ten students).
+%     \item Regularly (nine times) graded 80 homework assignments within 24 hours of submission.
+%     \item Helped write and proctor midterm exams.
+% \end{itemize}
+\fi
+
+\iffalse
+% \vspace{0.25cm}
+% \section{Professional Societies}
+% \begin{itemize}
+%     \item The Mathematical Optimization Society (member since 2018).
+%     \item The Institute of Electrical and Electronics Engineers (member since 2018).
+%     \item The Society for Industrial and Applied Mathematics (member since 2016).
+% \end{itemize}
+\fi
+
+\iffalse
+% \vspace{0.25cm}
+% \section{Selected industry experience}
+% \textit{Software Developer | Berkeley Lights, Inc.} \hfill  Summer 2016
+% \begin{itemize}
+%     \item Developed a continuous-time scheduling system (C\#) to run biofoundry RandD operations.
+%     \item Schedules computed > 200x faster, improved utilization relative to prior system.
+%     \item Integrated algorithm with SQL Server via command line application.
+% \end{itemize}
+% \textit{Industrial Engineer | Weber Metals} \hfill Summer 2014
+% \begin{itemize}
+%     \item Designed and carried out production experiments to optimize equipment utilization.
+%     \item Modeled heavy vehicle traffic as part of construction permitting for \$150 million capital expenditures project.
+% \end{itemize}
+\fi
+
+\end{document}
