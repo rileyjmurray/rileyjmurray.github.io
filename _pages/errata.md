@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /errata/
-title: errata
+title: Errata
 description: Corrections to publications and preprints.
 ---
 

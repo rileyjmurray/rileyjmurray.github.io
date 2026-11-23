@@ -98,14 +98,14 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: blog # blog_name will be displayed in your blog page
+blog_name: Blog # blog_name will be displayed in your blog page
 blog_description: occasional notes on numerical linear algebra, optimization, and software
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
 # Notes: short-form posts in the `_notes` collection, listed at /notes/.
 # Unfinished notes live in `_note_drafts/`, which Jekyll ignores.
-notes_name: notes
+notes_name: Notes
 notes_description: short posts, often written from my phone
 
 # Pagination

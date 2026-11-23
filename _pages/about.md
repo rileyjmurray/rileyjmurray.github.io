@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: Senior Member of Technical Staff, <a href="https://www.sandia.gov/">Sandia National Laboratories</a>.
 
