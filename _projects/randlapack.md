@@ -3,7 +3,7 @@ layout: software
 title: RandLAPACK
 description: Co-lead developer of high-performance randomized numerical linear algebra algorithms
 img:
-importance: 2
+importance: 4
 category: software
 development_status: active
 ---

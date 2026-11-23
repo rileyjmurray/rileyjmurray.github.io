@@ -3,7 +3,7 @@ layout: software
 title: sageopt
 description: A Python package for SAGE relaxations in signomial and polynomial optimization
 img:
-importance: 5
+importance: 6
 category: software
 development_status: maintenance
 ---

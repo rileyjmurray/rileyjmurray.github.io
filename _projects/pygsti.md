@@ -3,17 +3,33 @@ layout: software
 title: pyGSTi
 description: Maintainer of a Python package for quantum processor characterization
 img:
-importance: 4
+importance: 2
 category: software
 development_status: active
 ---
 
-I've maintained [pyGSTi](https://github.com/sandialabs/pyGSTi) since joining Sandia in 2023. The package supports experiment design, model fitting, analysis, and reporting for quantum processor characterization. My work combines new characterization methods with changes to the numerical machinery underneath them, in a codebase developed over more than a decade. I've contributed over 100 merged pull requests and have been its most active contributor since 2024.
+[pyGSTi](https://github.com/sandialabs/pyGSTi) supports experiment design, model fitting, analysis, and reporting for quantum processor characterization.
 
-One sustained effort is [leakage-aware gate set tomography](https://github.com/sandialabs/pyGSTi/pull/410): fitting models that describe population leaving a qubit's intended computational subspace, then analyzing those models with appropriate metrics and reports. I extended that infrastructure to [more general leakage spaces](https://github.com/sandialabs/pyGSTi/pull/707) and added an [effect-then-gate parameterization of mid-circuit measurements](https://github.com/sandialabs/pyGSTi/pull/693), separating outcome probabilities from the state changes that follow a measurement.
+**Role:** Maintainer since joining Sandia in 2023; most active contributor since 2024; over 100 merged pull requests.
 
-I introduced the [PyTorch-backed forward simulator](https://github.com/sandialabs/pyGSTi/pull/390), extended it to Lindblad and instrument models, and worked on GPU performance. A later [evaluation-plan rewrite](https://github.com/sandialabs/pyGSTi/pull/906) reuses circuit prefixes and suffixes and combines analytic derivatives with automatic differentiation. On a fixed-layout benchmark with a six-level, 10,080-parameter model, it reduced a warm Jacobian evaluation from 24.8 seconds to 120 milliseconds on a GH200.
+### Quantum models and characterization
 
-I've also added [simultaneous tomography experiment designs](https://github.com/sandialabs/pyGSTi/pull/735), which pack disjoint one- and two-qubit experiments across a device, and [D-optimal circuit selection](https://github.com/sandialabs/pyGSTi/pull/921) for reducing designs to a circuit budget. Alongside these features, I work on optimizer behavior, derivatives, numerical correctness, testing, and releases.
+- **Leakage-aware gate set tomography:** Added [model construction, metrics, and reports](https://github.com/sandialabs/pyGSTi/pull/410) for population leaving a qubit's computational subspace; extended the infrastructure to [more general leakage spaces](https://github.com/sandialabs/pyGSTi/pull/707).
+- **Mid-circuit measurements:** Added an [effect-then-gate parameterization](https://github.com/sandialabs/pyGSTi/pull/693) that separates outcome probabilities from post-measurement state changes.
 
-Documentation: <https://pygsti.readthedocs.io/>.
+### Differentiable simulation and GPU performance
+
+- **PyTorch simulation:** Introduced the [PyTorch-backed forward simulator](https://github.com/sandialabs/pyGSTi/pull/390) and extended it to Lindblad and instrument models.
+- **Circuit evaluation:** [Reworked the evaluation plan](https://github.com/sandialabs/pyGSTi/pull/906) to reuse circuit prefixes and suffixes and combine analytic derivatives with automatic differentiation.
+- **Measured performance:** Reduced a warm Jacobian evaluation from **24.8 seconds to 120 milliseconds** on a GH200, for a fixed-layout benchmark with a six-level, 10,080-parameter model.
+
+### Experiment design
+
+- **Simultaneous tomography:** Added [designs that pack disjoint one- and two-qubit experiments](https://github.com/sandialabs/pyGSTi/pull/735) across a device.
+- **Circuit budgets:** Added [D-optimal circuit selection](https://github.com/sandialabs/pyGSTi/pull/921) for reducing experiment designs to a specified budget.
+
+### Maintenance
+
+Optimizer behavior, derivatives, numerical correctness, tests, and releases across a codebase developed over more than a decade.
+
+[Documentation](https://pygsti.readthedocs.io/).

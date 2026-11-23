@@ -3,7 +3,7 @@ layout: software
 title: RandBLAS
 description: A C++ library for sketching in numerical linear algebra
 img:
-importance: 1
+importance: 3
 category: software
 development_status: active
 ---
