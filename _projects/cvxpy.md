@@ -1,10 +1,11 @@
 ---
-layout: page
+layout: software
 title: CVXPY
 description: Core developer and steering committee member
 img:
 importance: 3
 category: software
+development_status: active
 ---
 
 I've contributed to [CVXPY](https://www.cvxpy.org/) since 2018, became its third core developer in 2019, and sit on its steering committee. My work connects the modeling language users write to the conic optimization problems that solvers receive. I wrote the [MOSEK interface for CVXPY 1.0](https://github.com/cvxpy/cvxpy/pull/435), then [rewrote it around dualization and slack-variable reductions](https://github.com/cvxpy/cvxpy/pull/1103) to avoid unnecessarily large solver formulations, particularly for semidefinite and exponential-cone problems.

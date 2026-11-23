@@ -1,10 +1,11 @@
 ---
-layout: page
+layout: software
 title: sageopt
 description: A Python package for SAGE relaxations in signomial and polynomial optimization
 img:
 importance: 5
 category: software
+development_status: maintenance
 ---
 
 I created [sageopt](https://github.com/rileyjmurray/sageopt) during my PhD to make our work on signomial and polynomial optimization usable in computational experiments. These problems are generally nonconvex. Sageopt constructs convex relaxations using SAGE certificates of nonnegativity, giving users lower bounds on the optimum and tools for recovering feasible solutions. Comparing the two provides a way to assess an optimality gap.

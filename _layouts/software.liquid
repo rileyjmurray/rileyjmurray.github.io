@@ -1,0 +1,56 @@
+---
+layout: default
+---
+<div class="post">
+  <header class="post-header">
+    <h1 class="post-title">software</h1>
+    <p class="post-description">Open-source software.</p>
+  </header>
+  {% assign software_projects = site.projects | sort: 'importance' %}
+  {% assign current_project = page %}
+  {% if page.url == '/projects/' %}
+    {% assign current_project = software_projects | first %}
+  {% endif %}
+  <div class="software-browser" data-software-browser>
+    <nav class="software-sidebar" aria-label="Software projects">
+      {% assign statuses = 'active,maintenance' | split: ',' %}
+      {% for status in statuses %}
+        <section class="software-group">
+          <h2>
+            {% if status == 'active' %}Under active development{% else %}Maintenance-only{% endif %}
+          </h2>
+          <ul>
+            {% for project in software_projects %}
+              {% if project.development_status == status %}
+                <li>
+                  <a
+                    href="{{ project.url | relative_url }}"
+                    {% if project.url == current_project.url %}
+                      aria-current="page"
+                    {% endif %}
+                  >
+                    {{ project.title }}
+                  </a>
+                </li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+        </section>
+      {% endfor %}
+    </nav>
+    <section class="software-detail" aria-labelledby="software-project-title">
+      <h2 id="software-project-title" tabindex="-1">{{ current_project.title }}</h2>
+      <p class="software-status">
+        {% if current_project.development_status == 'maintenance' %}Maintenance-only{% else %}Under active development{% endif %}
+      </p>
+      <div class="software-narrative">
+        {% if page.url == '/projects/' %}
+          {{ current_project.content | markdownify }}
+        {% else %}
+          {{ content }}
+        {% endif %}
+      </div>
+    </section>
+  </div>
+</div>
+<script defer src="{{ '/assets/js/software-browser.js' | relative_url | bust_file_cache }}"></script>

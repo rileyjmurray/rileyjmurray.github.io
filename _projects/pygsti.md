@@ -1,10 +1,11 @@
 ---
-layout: page
+layout: software
 title: pyGSTi
 description: Maintainer of a Python package for quantum processor characterization
 img:
 importance: 4
 category: software
+development_status: active
 ---
 
 I've maintained [pyGSTi](https://github.com/sandialabs/pyGSTi) since joining Sandia in 2023. The package supports experiment design, model fitting, analysis, and reporting for quantum processor characterization. My work combines new characterization methods with changes to the numerical machinery underneath them, in a codebase developed over more than a decade. I've contributed over 100 merged pull requests and have been its most active contributor since 2024.

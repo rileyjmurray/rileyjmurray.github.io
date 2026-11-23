@@ -1,10 +1,11 @@
 ---
-layout: page
+layout: software
 title: RandBLAS
 description: A C++ library for sketching in numerical linear algebra
 img:
 importance: 1
 category: software
+development_status: active
 ---
 
 I lead development of [RandBLAS](https://github.com/BallisticLA/RandBLAS), a C++ library for the random dimension-reduction operations used in randomized numerical linear algebra. My contributions run from the [early sparse-sketching implementation](https://github.com/BallisticLA/RandBLAS/pull/1) through the public API, memory management, documentation, and releases. RandBLAS 1.0 shipped in September 2024; version 1.1, with expanded sparse support, followed in November 2025.

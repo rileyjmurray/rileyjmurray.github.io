@@ -1,10 +1,11 @@
 ---
-layout: page
+layout: software
 title: RandLAPACK
 description: Co-lead developer of high-performance randomized numerical linear algebra algorithms
 img:
 importance: 2
 category: software
+development_status: active
 ---
 
 I co-lead [RandLAPACK](https://github.com/BallisticLA/RandLAPACK/), which turns randomized numerical linear algebra methods into reusable high-performance algorithms. I've worked on the project since 2021, with particular attention to preconditioning, kernel matrices, and interfaces for matrices represented by their action on vectors. This lets an algorithm work with a sparse or implicitly defined matrix without first constructing a dense copy.
