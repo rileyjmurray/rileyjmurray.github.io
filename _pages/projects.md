@@ -1,8 +1,7 @@
 ---
 layout: software
-title: software
+title: Mathematical Software
 permalink: /projects/
-description: Open-source software.
 nav: true
 nav_order: 4
 ---

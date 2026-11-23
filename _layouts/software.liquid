@@ -3,8 +3,7 @@ layout: default
 ---
 <div class="post">
   <header class="post-header">
-    <h1 class="post-title">software</h1>
-    <p class="post-description">Open-source software.</p>
+    <h1 class="post-title">Mathematical Software</h1>
   </header>
   {% assign software_projects = site.projects | sort: 'importance' %}
   {% assign current_project = page %}
@@ -12,7 +11,7 @@ layout: default
     {% assign current_project = software_projects | first %}
   {% endif %}
   <div class="software-browser" data-software-browser>
-    <nav class="software-sidebar" aria-label="Software projects">
+    <nav class="software-sidebar" aria-label="Mathematical software projects">
       {% assign statuses = 'active,maintenance' | split: ',' %}
       {% for status in statuses %}
         <section class="software-group">
